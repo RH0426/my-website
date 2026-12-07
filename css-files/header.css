@@ -1,3 +1,9 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
 :root {
     --text-color: aliceblue;
     --alt-text-color: #36494e;
@@ -11,11 +17,15 @@ header {
     border-bottom-right-radius: 30px;
     color: var(--alt-text-color);
     font-family: "Major Mono Display", monospace;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .website-logo {
     border-radius: 50%;
     width: 50px;
+    margin: 1rem;
 }
 
 main {
@@ -43,6 +53,12 @@ main {
 .current-link {
     font-weight: bold;
     text-decoration: underline;
+}
+
+.top-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 .fa-angles-up {

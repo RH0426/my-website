@@ -1,3 +1,8 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
 :root {
     --bg-color: black;
     --alt-text-color: #36494e;

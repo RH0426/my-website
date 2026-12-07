@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --text-color: aliceblue;
+    --alt-text-color: #36494e;
+}
+
+footer {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--alt-text-color);
+}
+
+.footer-link {
+    color: black;
+    text-decoration: none;
+    margin: 0.1rem;
+}
+
+.footer-link-section {
+    flex-direction: row;
+    display: flex;
+}

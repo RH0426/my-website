@@ -1,0 +1,186 @@
+.main-div {
+    background-image: url(../images/PlanPage_bg_image.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5rem;
+}
+
+
+/* INTRO SECTION */
+
+.chooseYourPlan {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro-ptags {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.billingSwitch {
+    display: flex;
+    padding: 0.5rem;
+}
+
+.billSwitch-monthly {
+    margin-right: 0.5rem;
+}
+
+.billSwitch-annually {
+    margin-left: 0.5rem;;
+}
+
+.fa-toggle-on {
+    color: #3457dc;
+}
+
+.options {
+    padding: 1rem;
+    display: flex;
+}
+
+/* FREE CARD */
+
+.free-card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 0 10px 2px black;
+    margin-right: 2rem;
+    margin-left: 2rem;
+}
+
+.cost {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    margin: 1rem;
+}
+
+.cost-text {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.details {
+    margin: 1rem;
+}
+
+.list-item1 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.list-item2 {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.eft-listItem {
+    display: flex;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.eft-text {
+    margin-right: 1rem;
+}
+
+.feu-text {
+    color: #a8afc4;
+    border: 1px solid #a8afc4;
+    cursor: pointer;
+}
+
+.createAccount-button {
+    border-radius: 30px;
+    background: rgb(184, 184, 184);
+    padding: 1rem;
+    box-shadow: 2px 2px rgb(145, 145, 145);
+    cursor: pointer;
+}
+
+.createAccount-button:hover {
+    background-color: royalblue;
+    box-shadow: none;
+    transition: 0.5s;
+    transform: scale(1.1);
+}
+
+.createAccount {
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.list {
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* STANDARD CARD  */
+
+.standard-card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 0 10px 2px black;
+    margin-right: 2rem;
+    margin-left: 2rem;
+}
+
+.s-cost {
+    display: flex;
+    justify-content: center;
+}
+
+.per-month {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.dd-main {
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem;
+    padding: 0.5rem 2rem 0.5rem 2rem;
+    border: 1px solid black;
+}
+
+.dropdown-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.sub-dd-text {
+    font-size: 15px;
+    color: grey;
+    padding-left: 1rem;
+}
+
+/* ENTERPRISE CARD  */
+
+.enterprise-card {
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 0 10px 2px black;
+    margin-right: 2rem;
+    margin-left: 2rem;
+}

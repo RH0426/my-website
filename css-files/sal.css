@@ -1,0 +1,122 @@
+body {
+    background-color: #8aa8c6;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro-section {
+    width: 41vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 40px;
+    background-color: #36494e;
+    margin: 4vw;
+    padding: 1vw;
+    color: aliceblue;
+}
+
+.introduction {
+    padding: 2vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.article-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.article-box1 {
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    border-radius: 30px;
+    background-color: #647a91;
+    width: 55vw;
+    margin: 1rem;
+}
+
+.article-list-image1 {
+    width: 15vw;
+    height: 15vw;
+    background-image: url(../images/ferrari-logo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 2rem;
+    border-radius: 30px;
+}
+
+.article-list-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.publish-date {
+    font-size: 25px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+
+}
+
+.sal-article-title {
+    font-size: 40;
+}
+
+.article-box2 {
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    border-radius: 30px;
+    background-color: #647a91;
+    width: 55vw;
+    margin: 1rem;
+}
+
+.article-list-image2 {
+    width: 15vw;
+    height: 15vw;
+    background-image: url(../images/koenigsegg-logo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 2rem;
+    border-radius: 30px;
+}
+
+.publish-date {
+    font-size: 25px;
+}
+
+.article-box3 {
+    display: flex;
+    flex-direction: row;
+    padding: 2rem;
+    border-radius: 30px;
+    background-color: #647a91;
+    width: 55vw;
+    margin: 1rem;
+}
+
+.article-list-image3 {
+    width: 15vw;
+    height: 15vw;
+    background-image: url(../images/pagani-logo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 2rem;
+    border-radius: 30px;
+}

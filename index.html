@@ -9,6 +9,7 @@
     <!------- css links ------->
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="css-files/header.css">
+    <link rel="stylesheet" href="css-files/footer.css">
     <!------- css links ------->
     <!------- fonts ------->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,14 +21,18 @@
   </head>
   <body>
     <header id="header">
-      <img class="website-logo" src="images/website-logo.jpg" alt="Portland highschool's bulldog logo">
-      <p  class="header" id="Top">My Website</p>
-      <nav>
-        <a class="nav-link current-link" href="">Home Page</a>
-        <a class="nav-link" href="class-projects.html">HTML Projects</a>
-        <a class="nav-link" href="recipe-project/recipe-home.html">Recipe Project</a>
-        <a class="nav-link" href="mailto:246800@portlandschools.org">Contact</a>
-      </nav>
+      <div class="top-header">
+        <img class="website-logo" src="images/website-logo.jpg" alt="Portland highschool's bulldog logo">
+        <p  class="header" id="Top">My Website</p>
+      </div>
+      <div class="nav-div">
+        <nav>
+          <a class="nav-link current-link" href="">Home Page</a>
+          <a class="nav-link" href="pages/class-projects.html">HTML Projects</a>
+          <a class="nav-link" href="recipe-project/recipe-home.html">Recipe Project</a>
+          <a class="nav-link" href="mailto:246800@portlandschools.org">Contact</a>
+        </nav>
+      </div>
     </header>
     <main>
       <a href="#header"><i class="fa-solid fa-angles-up"></i></a>
@@ -93,12 +98,18 @@
       </section>
     </main>
      <footer>
-      <p>Footer</p>
-      <a class="footer-link" href="#Top">Go back to Top</a>
-      <a class="footer-link" href="https://classroom.google.com/h/st" target="_blank">Google classroom</a>
-      <a class="footer-link" href="https://docs.google.com/document/u/0/?tgif=c" target="_blank">Google docs</a>
-      <a class="footer-link" href="https://drive.google.com/drive/my-drive?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto" target="_blank">Google drive</a>
-      <a class="footer-link" href="https://github.com/RH0426" target="_blank">Github Repository</a>
+      <div class="footer-left">
+        <p>Reid Hughes</p>
+        <p>284 Cumberland Ave</p>
+        <p>Portland ME, 04101</p>
+        <p>246800@portlandschools.org</p>
+      </div>
+      <p>&copy; 2026 Web Dev</p>
+      <div class="footer-link-section">
+        <a class="footer-link" href="https://classroom.google.com/h/st" target="_blank"><i class="fa-brands fa-google-scholar"></i></a>
+        <a class="footer-link" href="https://drive.google.com/drive/my-drive?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto" target="_blank"><i class="fa-brands fa-google-drive"></i></a>
+        <a class="footer-link" href="https://github.com/RH0426" target="_blank"><i class="fa-brands fa-github"></i></a>
+      </div>
      </footer>
   </body>
 </html>

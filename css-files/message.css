@@ -1,0 +1,90 @@
+.messages {
+    background-color: aliceblue;
+    border: 2px solid black;
+    position: relative;
+}
+
+.m-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fa-magnifying-glass {
+    font-size: 7vw;
+    padding-right: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.m-h1 {
+    padding-left: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.m-middle {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-icon {
+    width: 75px;
+    border-radius: 50%;
+    padding: 1rem;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    margin: 0.5rem;
+    background-color: rgb(230, 231, 233);
+    border-radius: 10px;
+}
+
+.contact-piece{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.m-bottom {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 1rem;
+}
+
+.fa-comments {
+    background-color: rgb(156, 88, 219);
+    border-radius: 15px;
+    width: 30px;
+    height: 30px;
+    padding: 0.5rem;
+    color: aliceblue;
+}
+
+.fa-folder-open {
+    color: rgb(86, 86, 86);
+    width: 35px;
+    height: 35px;
+    padding: 0.5rem;
+}
+
+.fa-circle-user {
+    color: rgb(86, 86, 86);
+    width: 35px;
+    height: 35px;
+    padding: 0.5rem;
+}
+
+.fa-pencil {
+    color: aliceblue;
+    background-color: rgb(4, 4, 59);
+    position:absolute;
+    width: 45px;
+    height: 45px;
+    border-radius: 20px;
+    padding: 0.75rem;
+    right: 30px;
+    bottom: 75px;
+}

@@ -139,37 +139,60 @@ const tip_calculator = (bill_amount, tip_percent) => bill_amount * tip_percent/1
 
 
 ///// FUNCTIONS ACTIVITY
-function fahrenheitToCelsius (tempF) {
-    const halfOne = tempF - 32
-    const frac = 5/9
+// function fahrenheitToCelsius (tempF) {
+//     const halfOne = tempF - 32
+//     const frac = 5/9
 
-    const tempC = halfOne * frac
-    return tempC
-}
-user_temp = fahrenheitToCelsius(212)
-user_temp2 = fahrenheitToCelsius(68)
+//     const tempC = halfOne * frac
+//     return tempC
+// }
+// user_temp = fahrenheitToCelsius(212)
+// user_temp2 = fahrenheitToCelsius(68)
 
-console.log(`Your first temp is ${user_temp} and your second temp is ${user_temp2}`)
-
-
-const milesTokilometers = (miles) => {
-    const kilometers = miles * 1.609
-    return kilometers
-}
-
-user_kilometers = milesTokilometers(5)
-user_kilometers2 = milesTokilometers(26.2)
-
-console.log(`Your first distance is ${user_kilometers}km and your second distance is ${user_kilometers2}km`)
+// console.log(`Your first temp is ${user_temp} and your second temp is ${user_temp2}`)
 
 
-const calculateTotalCost = (price, taxRate, shippingFee) => {
-    const taxCost = price * taxRate
-    const totalShoppingCost = price + taxCost + shippingFee
+// const milesTokilometers = (miles) => {
+//     const kilometers = miles * 1.609
+//     return kilometers
+// }
 
-    return totalShoppingCost
-}
+// user_kilometers = milesTokilometers(5)
+// user_kilometers2 = milesTokilometers(26.2)
 
-user_cost = calculateTotalCost(50, 0.06, 8)
+// console.log(`Your first distance is ${user_kilometers}km and your second distance is ${user_kilometers2}km`)
 
-console.log(`Your total cost is $${user_cost}`)
+
+// const calculateTotalCost = (price, taxRate, shippingFee) => {
+//     const taxCost = price * taxRate
+//     const totalShoppingCost = price + taxCost + shippingFee
+
+//     return totalShoppingCost
+// }
+
+// user_cost = calculateTotalCost(50, 0.06, 8)
+
+// console.log(`Your total cost is $${user_cost}`)
+
+
+
+
+
+///// ARRAYS ACTIVITY /////
+const myPlaylist = ["Second Hand", "Cardigan", "All Falls Down", "We Don't Care"]
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+
+console.log(myPlaylist[0])
+console.log(myPlaylist[2])
+console.log(myPlaylist[myPlaylist.length - 1])
+
+myPlaylist.push("Heartless")
+myPlaylist.unshift("Sweet Home")
+console.log(myPlaylist)
+console.log(myPlaylist.length)
+const last = myPlaylist.pop(myPlaylist[myPlaylist.length - 1])
+console.log(last)
+
+myPlaylist[1] = "Gold Digger"
+console.log(myPlaylist)

@@ -40,6 +40,7 @@
     margin: 0.5rem;
     background-color: rgb(230, 231, 233);
     border-radius: 10px;
+    position: relative;
 }
 
 .contact-piece{
@@ -80,11 +81,27 @@
 .fa-pencil {
     color: aliceblue;
     background-color: rgb(4, 4, 59);
-    position:absolute;
+    position:fixed;
     width: 45px;
     height: 45px;
     border-radius: 20px;
     padding: 0.75rem;
     right: 30px;
     bottom: 75px;
+}
+
+.p-dot-g {
+    position: absolute;
+    color: rgb(85, 3, 85);
+    font-size: 30px;
+    right: 20px;
+    top: 5px;
+}
+
+.p-dot-o {
+    position: absolute;
+    color: rgb(85, 3, 85);
+    font-size: 30px;
+    right: 20px;
+    top: 5px;
 }
